@@ -23,7 +23,7 @@ import requests
 from PIL import Image
 
 TZ = ZoneInfo(os.environ.get("WA_TIMEZONE", "Europe/Amsterdam"))
-MAX_LATE_MIN = 45
+MAX_LATE_MIN = 360
 MAX_BLOB_BYTES = 950_000
 NEON_CFG = Path("/Users/marclamberts/Downloads/03 Apps & Agents/WA Match Hub 26-27/config/neon.json")
 LOCAL_ENV = Path("/Users/marclamberts/Downloads/Agents/pipelines/eredivisie-opta-pipeline/.env")
